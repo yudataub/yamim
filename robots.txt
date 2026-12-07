@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yudataub.github.io/yamim/sitemap.xml
+Sitemap: https://www.kol-toda.co.il/yamim/sitemap.xml
